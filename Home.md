@@ -34,7 +34,7 @@ Then Download:
 ```
 MarkLogic JDBC 4.2 Driver, 42.1.4
 ```
-> [https://github.com/marklogic-community/ml-jdbc-driver/blob/master/jar/mljdbc-42.1.4.jar](https://github.com/marklogic-community/ml-jdbc-driver/blob/master/jar/mljdbc-42.1.4.jar)
+> [https://github.com/marklogic-community/ml-jdbc-driver/blob/v0.3-beta/mljdbc-42.1.4.jar](https://github.com/marklogic-community/ml-jdbc-driver/blob/v0.3-beta/mljdbc-42.1.4.jar)
 
 or
 ```
